@@ -1,8 +1,10 @@
-i=7
-j=1
-print("Table of",i,"is:")
-while (j<=10):
-    print(i ,"X" ,j, "=",(i*j))
-    j=j+1
+num=int(input("Enter the Number:"))
+if num<=0:
+    num= int(input("Provide a positive Number:"))
+while num>=1:
+    if num%2==0:
+        print (num)
+    num=num-1
+print("LIFT OFF")
 
-    
+

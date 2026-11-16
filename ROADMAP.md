@@ -18,7 +18,7 @@
 
 ### Week 1: Loops and data structures
 
-- [ ] **Day 1 · Mon 2 Nov · 2h · `for` loops and `range()`.** First install `requests` if you have not already. *Build:* a times-table printer for any number.
+- [x] **Day 1 · Mon 2 Nov · 2h · `for` loops and `range()`.** First install `requests` if you have not already. *Build:* a times-table printer for any number.
 - [ ] **Day 2 · Tue 3 Nov · 2h · `while`, `break`, `continue`.** *Build:* a number-guessing game that counts attempts.
 - [ ] **Day 3 · Wed 4 Nov · 2h · Strings: methods, slicing, f-strings.** *Build:* a text cleaner that trims, lowercases and removes punctuation, the same first step used on text for AI.
 - [ ] **Day 4 · Thu 5 Nov · 2h · Lists: indexing, methods, looping.** *Build:* a marks tracker that reports the highest, lowest and average.

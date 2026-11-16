@@ -13,7 +13,7 @@ Tick a skill only when you can do it **without looking it up** and explain it ou
 
 ## 2. Loops (Days 1-2)
 
-- [ ] Loop with `for` and `range()`
+- [x] Loop with `for` and `range()`
 - [ ] Loop with `while` and avoid infinite loops
 - [ ] Use `break` and `continue`
 - [ ] Write nested loops
